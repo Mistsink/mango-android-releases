@@ -39,7 +39,7 @@ This is the official public release repository for **Mango Android** (`https://m
 - **Per-Site Language & Toggle Memory:** Automatically remembers your preferred target language and auto-translate toggle for each site.
 - **12-Hour Anti-Kill Translated Page Disk Cache:** Even if Android kills Mango in the background while you reply to messages, already translated pages reload locally from disk for 12 hours—**never re-charging your credits**.
 - **Local CBZ / ZIP / PDF Reader:** Open and translate your own DRM-free local comic archives directly inside Mango.
-- **8 Target Languages:** Translates from Japanese, Korean, English, and more into **Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Spanish, French, and Italian**.
+- **9 Target Languages:** Translates from Japanese, Korean, English, and more into **Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Spanish, French, Portuguese, and Italian**.
 - **In-App Auto-Updater:** Receives signed updates directly from this repository so you can upgrade cleanly in place.
 
 ### 📥 Download & Install
@@ -129,7 +129,7 @@ Yes. Sign in with the same Mango account and your passes and lifetime credits sy
 - **分站点记忆偏好：** 自动记住每个常用站点的目标语言与自动翻译开关，下次打开直接看。
 - **12 小时防杀后台磁盘缓存：** 中途切去回微信即使被系统杀后台，12 小时内重进依然直接读取本地已译缓存，**绝不二次扣点**。
 - **本地 CBZ / ZIP / PDF 漫画阅读器：** 离线翻看自己的本地漫画压缩包或按需原位翻译，一个 App 全搞定。
-- **支持 8 种目标语言：** 支持从日语、韩语、英语等译为 **简体中文、繁体中文、英语、日语、韩语、西班牙语、法语、意大利语**。
+- **支持 9 种目标语言：** 支持从日语、韩语、英语等译为 **简体中文、繁体中文、英语、日语、韩语、西班牙语、法语、葡萄牙语、意大利语**。
 - **应用内自动更新：** 直接对接本仓库正式发布源，有新版时应用内一键原地升级。
 
 ### 📥 下载与安装
