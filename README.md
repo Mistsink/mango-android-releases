@@ -2,16 +2,15 @@
 
 # 🥭 Mango for Android — Official Release Distribution
 
-**Fast, affordable, multi-platform AI manga & webtoon translator with a built-in GeckoView 153 manga browser.**
+**Fast, affordable, multi-platform AI manga & webtoon translator with a built-in manga browser.**
 
 [![Latest Release](https://img.shields.io/github/v/release/Mistsink/mango-android-releases?color=F58B1D&label=Latest%20APK&style=flat-square)](https://github.com/Mistsink/mango-android-releases/releases/latest)
-[![Platform](https://img.shields.io/badge/Android-12%2B%20arm64-7FA95E?style=flat-square&logo=android&logoColor=white)](https://mangaot.top/android)
-[![APK Size](https://img.shields.io/badge/APK%20Size-~92%20MB-2C1A12?style=flat-square)](https://github.com/Mistsink/mango-android-releases/releases/latest)
+[![Platform](https://img.shields.io/badge/Android-12%2B-7FA95E?style=flat-square&logo=android&logoColor=white)](https://mangaot.top/en/android)
 [![Chrome Web Store](https://img.shields.io/badge/Chrome-Extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/mangatranslator/miinkhcmnpollnoaonnbkbmnpjpbgfcc)
 [![Firefox Add-on](https://img.shields.io/badge/Firefox-Add--on-FF7139?style=flat-square&logo=firefox&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/mangaot/)
 [![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/QyaNGXZ9Sr)
 
-[Official Website](https://mangaot.top) · [Android Download Page](https://mangaot.top/android) · [Download Latest APK](https://github.com/Mistsink/mango-android-releases/releases/latest) · [iOS Waitlist](https://mangaot.top/ios-waitlist)
+[Official Website](https://mangaot.top) · [Android Download Page](https://mangaot.top/en/android) · [Download Latest APK](https://github.com/Mistsink/mango-android-releases/releases/latest) · [Guides](https://mangaot.top/en/guides)
 
 **Language:** [English](#english) | [简体中文](#简体中文)
 
@@ -23,39 +22,37 @@
 
 ## English
 
-This is the official public release repository for **Mango Android** (`https://mangaot.top`), hosting signed release APKs and powering the app's built-in auto-updater.
+This is the official download repository for **Mango for Android** (`https://mangaot.top`), hosting official release APKs and in-app updates.
 
-**Mango** (**Mango — AI Manga Translator** / **Mango 漫画翻译**) is a neutral, general-purpose AI manga and webtoon translation tool for everyday readers and language learners—built around four principles: **Affordable · Multi-Platform · Fast · Effortless**.
+**Mango** (**Mango — AI Manga Translator** / **Mango 漫画翻译**) is a neutral, general-purpose AI manga and webtoon translator for everyday readers and language learners—built around four simple promises: **Affordable · Multi-Platform · Fast · Effortless**.
 
-### ✨ Key Features (Android `v0.2.5`)
+### ✨ Key Features
 
-- **Built-in GeckoView 153 Manga Browser:** Read web comics cleanly without fragile third-party browser forks or screen-overlay hacks.
-- **Viewport-Priority Continuous Auto-Translation:** Translates panels currently on your screen first as you scroll, keeping reading smooth and natural.
-- **Fast, Art-Respecting Translation Pipeline:**
-  - **~0.7–1.8s** server processing for standard manga pages; **~2.4s** for **12,000px+ long Korean webtoons**.
-  - Preserves speech bubbles, vertical Japanese typography, fonts/colors, and original artwork.
-  - Intentionally **protects complex hand-drawn SFX and stylized art text** instead of smudging them.
-- **Built-in WASM Adblock:** Runs **EasyList + EasyList China** natively inside the engine for distraction-free reading.
-- **Per-Site Language & Toggle Memory:** Automatically remembers your preferred target language and auto-translate toggle for each site.
-- **12-Hour Anti-Kill Translated Page Disk Cache:** Even if Android kills Mango in the background while you reply to messages, already translated pages reload locally from disk for 12 hours—**never re-charging your credits**.
-- **Local CBZ / ZIP / PDF Reader:** Open and translate your own DRM-free local comic archives directly inside Mango.
+- **Built-in Manga Browser:** Read web comics cleanly right inside Mango—no buggy third-party browser extensions or floating screenshot overlays.
+- **Smooth Auto-Translation as You Scroll:** Translates the panels on your screen automatically as you read, keeping the pace natural and uninterrupted.
+- **Fast & Art-Respecting Translation:**
+  - Translates standard manga pages in **about a second**, and handles long vertical Korean webtoons smoothly too.
+  - Preserves original speech bubbles, vertical Japanese reading feel, font styles, colors, and surrounding artwork.
+  - Carefully **protects hand-drawn sound effects (SFX) and stylized art text** instead of smudging the art.
+- **Built-in Ad Blocker:** Keeps popup ads out of your way for clean, comfortable reading on mobile.
+- **Per-Site Memory:** Remembers your preferred target language and auto-translate toggle for each site automatically.
+- **No Double-Charging When Switching Apps:** Already-translated pages stay saved locally for 12 hours—even if you switch to reply to a message and come back, your chapter reopens right away without charging credits again.
+- **Local CBZ / ZIP / PDF Reader:** Open and translate your own local comic files directly inside Mango.
 - **9 Target Languages:** Translates from Japanese, Korean, English, and more into **Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Spanish, French, Portuguese, and Italian**.
-- **In-App Auto-Updater:** Receives signed updates directly from this repository so you can upgrade cleanly in place.
+- **In-App Auto-Updater:** Notifies you inside the app whenever a new version is ready so you can update in a tap.
 
 ### 📥 Download & Install
 
-| Requirement | Specification |
+| Item | Details |
 | :--- | :--- |
-| **Latest Release** | `v0.2.5` (see [Releases](https://github.com/Mistsink/mango-android-releases/releases/latest) for newest tag) |
-| **OS Requirement** | Android 12 or newer (API 31+) |
-| **CPU Architecture** | 64-bit `arm64-v8a` |
-| **APK Size** | ~92 MB (signed, R8-minified direct-distribution build) |
+| **Latest Release** | See [Releases](https://github.com/Mistsink/mango-android-releases/releases/latest) for the newest version |
+| **System Requirement** | Android 12 or newer |
 
 **Installation Steps:**
-1. Download the latest `.apk` from **[GitHub Releases](https://github.com/Mistsink/mango-android-releases/releases/latest)** or **[mangaot.top/android](https://mangaot.top/android)**.
-2. Tap the downloaded APK file. If prompted by Android, enable *"Install unknown apps"* for your browser or file manager.
-3. Open **Mango**, sign in to claim your **free trial credits** (synced with desktop extensions), and start reading.
-4. Future releases will notify you inside the app via the built-in auto-updater.
+1. Download the latest `.apk` from **[GitHub Releases](https://github.com/Mistsink/mango-android-releases/releases/latest)** or **[mangaot.top/en/android](https://mangaot.top/en/android)**.
+2. Tap the downloaded file to install. If Android asks, allow *"Install unknown apps"* for your browser or file manager.
+3. Open **Mango**, sign in to claim your **10 free trial credits** (synced with desktop extensions), and start reading.
+4. Future updates can be installed directly inside the app.
 
 ### 🌐 Multi-Platform Ecosystem & Synced Pricing
 
@@ -65,40 +62,40 @@ Your account, passes, and credit balance sync automatically across all platforms
 | :--- | :--- | :--- |
 | **Google Chrome / Chromium** | Live | [Chrome Web Store](https://chromewebstore.google.com/detail/mangatranslator/miinkhcmnpollnoaonnbkbmnpjpbgfcc) |
 | **Mozilla Firefox** | Live | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/mangaot/) |
-| **Android (Native App)** | Live (`v0.2.5`, ~92 MB) | [mangaot.top/android](https://mangaot.top/android) · [GitHub Releases](https://github.com/Mistsink/mango-android-releases/releases/latest) |
-| **iOS (Native App)** | In Development | [Join iOS Waitlist](https://mangaot.top/ios-waitlist) |
+| **Android (Native App)** | Live | [mangaot.top/en/android](https://mangaot.top/en/android) · [GitHub Releases](https://github.com/Mistsink/mango-android-releases/releases/latest) |
+| **iOS (Native App)** | In Development | Release updates shared on [Discord](https://discord.gg/QyaNGXZ9Sr) |
 
 **Pricing (Synced Across Chrome, Firefox & Android):**
-- **Free Trial:** Starter credits included on signup. Credits are deducted per successfully translated image; **failed or blank images are never billed**.
+- **Free Trial:** 10 starter credits included on signup. Credits are charged only per successfully translated image—**failed or blank images are never billed**.
 - **Weekly Pass:** `$1.69` / `¥9.9` (7 days, 300 credits)
 - **Monthly Pass (Popular):** `$4.99` / `¥29.9` (30 days, 1,500 credits)
 - **Pro Monthly Pass:** `$7.99` / `¥49.9` (30 days, 3,000 credits)
 - **Lifetime Credits (Never Expire):** `$3.39` / `¥19.9` (500 credits)
 
-### 🔒 Privacy, Security & Compliance
+### 🔒 Privacy & Positioning
 
-- **Official Signed Release Builds:** Every APK published here is a non-debuggable, R8-minified release build signed consistently for clean in-place upgrades.
-- **Minimal Permissions:** Unneeded manifest permissions (such as unused notification, high-sampling-rate sensor, and audio-settings hooks) are stripped from release builds.
-- **Neutral Utility Positioning:** Mango is a general-purpose comic translation tool for personal reading and language learning. It does not host comics, bundle third-party content catalogs, or bypass DRM/paywalls.
+- **Official Signed Releases:** Every APK published here is an official signed release build that upgrades cleanly in place.
+- **Minimal Permissions:** Only requests permissions needed for reading and downloading updates.
+- **Neutral Reading Utility:** Mango is a general-purpose comic translation and local reading tool for personal reading and language learning. It does not host comics, bundle content catalogs, or bypass paywalls/DRM.
 
 ### ❓ FAQ
 
 <details>
-<summary><strong>Why is the APK ~92 MB?</strong></summary>
+<summary><strong>Will I get charged again if I switch apps and come back?</strong></summary>
 
-Mango embeds a full **GeckoView 153** rendering engine plus a Rust/WASM EasyList adblock runtime so you get native image capture, clean in-place panel replacement, and ad-free reading without relying on broken mobile browser workarounds. Release packaging uses R8 shrinking plus native library and DEX compression to keep the direct-download APK compact (~92 MB).
-</details>
-
-<details>
-<summary><strong>Will I get charged again if Android closes Mango in the background?</strong></summary>
-
-No. Mango writes translated pages into a **12-hour anti-kill local disk cache**. Reopening your chapter within 12 hours restores the translated pages instantly without re-billing credits.
+No. Translated pages are kept locally for 12 hours, so reopening your chapter after switching to another app restores the translated pages right away without charging credits again.
 </details>
 
 <details>
 <summary><strong>Do my desktop Chrome/Firefox credits work on Android?</strong></summary>
 
 Yes. Sign in with the same Mango account and your passes and lifetime credits sync automatically across Chrome, Firefox, and Android.
+</details>
+
+<details>
+<summary><strong>What if an image fails to translate or has no text?</strong></summary>
+
+Failed or blank images are never billed.
 </details>
 
 ### 💬 Community & Support
@@ -113,39 +110,37 @@ Yes. Sign in with the same Mango account and your passes and lifetime credits sy
 
 ## 简体中文
 
-本仓库是 **Mango 漫画翻译 Android 版**（`https://mangaot.top`）的官方公开分发仓库，用于托管正式签名 APK 并为客户端内置自动更新器提供更新源。
+本仓库是 **Mango 漫画翻译 Android 版**（`https://mangaot.top`）的官方公开下载仓库，提供正式安装包与客户端内自动更新支持。
 
 **Mango 漫画翻译** 是一款中立、通用的 AI 漫画与条漫翻译工具，服务于个人日常追漫与日韩外语学习，围绕四大核心体验打造：**便宜 · 多端 · 快 · 好用省心**。
 
-### ✨ 核心亮点（Android `v0.2.5`）
+### ✨ 核心亮点
 
-- **内置 GeckoView 153 漫画浏览器：** 告别容易闪退的第三方魔改浏览器与错位的截屏悬浮球，原生原图级精准替换。
-- **视口优先连续自动翻译：** 边滑边译，优先翻译当前屏幕可见画面，阅读节奏丝滑不断档。
-- **极速且尊重原画的翻译管线：**
-  - 常规漫画单页服务端处理约 **0.7–1.8 秒**，**12,000px+ 超长韩漫条漫约 2.4 秒**。
-  - 保留原对话气泡、日漫竖排排版、字体颜色与原画底图。
-  - **主动保护复杂手绘拟声词（SFX）与艺术字**，不为了硬译而把画面涂糊。
-- **内置 WASM 广告拦截：** 引擎级运行 **EasyList + EasyList China**，清爽沉浸无弹窗打扰。
-- **分站点记忆偏好：** 自动记住每个常用站点的目标语言与自动翻译开关，下次打开直接看。
-- **12 小时防杀后台磁盘缓存：** 中途切去回微信即使被系统杀后台，12 小时内重进依然直接读取本地已译缓存，**绝不二次扣点**。
-- **本地 CBZ / ZIP / PDF 漫画阅读器：** 离线翻看自己的本地漫画压缩包或按需原位翻译，一个 App 全搞定。
-- **支持 9 种目标语言：** 支持从日语、韩语、英语等译为 **简体中文、繁体中文、英语、日语、韩语、西班牙语、法语、葡萄牙语、意大利语**。
-- **应用内自动更新：** 直接对接本仓库正式发布源，有新版时应用内一键原地升级。
+- **内置专属漫画浏览器：** 打开即看，告别容易闪退的魔改浏览器与错位的截屏悬浮球，阅读体验干净顺手。
+- **边滑边译，顺畅不断档：** 开启自动翻译后随滑动自动翻译当前画面，阅读节奏自然流畅。
+- **速度快、不毁原画：**
+  - 常规漫画单页约 **1 秒** 即可完成翻译，超长韩漫条漫也能流畅连译。
+  - 保留原对话气泡、日漫竖排观感、字体配色与原画细节。
+  - **主动保护手绘拟声词与艺术字**，不把原画糊成一团。
+- **内置广告拦截：** 过滤网页烦人弹窗，手机小屏看漫画更清爽。
+- **分站点记住偏好：** 自动记住每个常用网站的目标语言和自动翻译开关，下次打开直接看。
+- **切出去回消息不重复扣费：** 已翻译的页面会在本地保留 12 小时，中途切去回微信再回来直接秒开，**绝不二次扣点**。
+- **支持本地 CBZ / ZIP / PDF 阅读：** 手机里保存的本地漫画文件也能直接翻看或按需翻译。
+- **支持 9 种目标语言：** 支持将日语、韩语、英语等漫画翻译为 **简体中文、繁体中文、英语、日语、韩语、西班牙语、法语、葡萄牙语、意大利语**。
+- **应用内一键更新：** 有新版时会在应用内提醒，无需手动折腾即可原地升级。
 
 ### 📥 下载与安装
 
 | 项目 | 说明 |
 | :--- | :--- |
-| **当前版本** | `v0.2.5`（最新版本请以 [Releases](https://github.com/Mistsink/mango-android-releases/releases/latest) 为准） |
-| **系统要求** | Android 12 及以上（API 31+） |
-| **处理器架构** | 64 位 `arm64-v8a` |
-| **安装包大小** | 约 92 MB（正式签名、R8 精简压缩包） |
+| **最新版本** | 请在 [Releases](https://github.com/Mistsink/mango-android-releases/releases/latest) 获取最新版安装包 |
+| **系统要求** | Android 12 及以上 |
 
 **安装步骤：**
-1. 前往 **[GitHub Releases](https://github.com/Mistsink/mango-android-releases/releases/latest)** 或官网 **[mangaot.top/android](https://mangaot.top/android)** 下载最新 `.apk` 安装包。
+1. 前往 **[GitHub Releases](https://github.com/Mistsink/mango-android-releases/releases/latest)** 或官网 **[mangaot.top/zh-CN/android](https://mangaot.top/zh-CN/android)** 下载最新 `.apk` 安装包。
 2. 点击安装包完成安装；若安卓系统提示权限，允许当前浏览器或文件管理器安装未知来源应用即可。
-3. 打开 **Mango** 登录账号领取**免费试用额度**（与电脑端扩展额度互通），即可开始阅读。
-4. 后续有新版本时，可直接在应用内通过内置更新器升级。
+3. 打开 **Mango** 登录账号领取 **10 积分免费试用**（与电脑端扩展额度互通），即可开始阅读。
+4. 后续有新版本时，可直接在应用内升级。
 
 ### 🌐 全端支持与同步定价
 
@@ -155,40 +150,40 @@ Yes. Sign in with the same Mango account and your passes and lifetime credits sy
 | :--- | :--- | :--- |
 | **Chrome / Chromium 浏览器** | 已上线 | [Chrome 应用商店](https://chromewebstore.google.com/detail/mangatranslator/miinkhcmnpollnoaonnbkbmnpjpbgfcc) |
 | **Firefox 浏览器** | 已上线 | [Firefox 附加组件商店](https://addons.mozilla.org/en-US/firefox/addon/mangaot/) |
-| **Android 原生客户端** | 已上线（`v0.2.5`，约 92 MB） | [mangaot.top/android](https://mangaot.top/android) · [GitHub Releases](https://github.com/Mistsink/mango-android-releases/releases/latest) |
-| **iOS 原生客户端** | 开发中 | [加入 iOS 候补名单](https://mangaot.top/ios-waitlist) |
+| **Android 原生客户端** | 已上线 | [mangaot.top/zh-CN/android](https://mangaot.top/zh-CN/android) · [GitHub Releases](https://github.com/Mistsink/mango-android-releases/releases/latest) |
+| **iOS 原生客户端** | 开发中 | 上线动态将在 [QQ 群](https://qm.qq.com/q/HgkDI91wIg) 与 [Discord](https://discord.gg/QyaNGXZ9Sr) 第一时间通知 |
 
 **透明定价（Chrome / Firefox / Android 全端通用）：**
-- **注册试用：** 新注册即赠免费试用额度；按实际翻译成功图片扣点，**失败图或空白图不扣费**。
+- **注册试用：** 新注册即赠 10 积分免费试用；按实际翻译成功图片扣点，**失败图或空白图不扣费**。
 - **周卡：** `¥9.9` / `$1.69`（7 天有效，300 点）
 - **月卡（最受欢迎）：** `¥29.9` / `$4.99`（30 天有效，1,500 点）
 - **Pro 月卡：** `¥49.9` / `$7.99`（30 天有效，3,000 点）
 - **永久点数包（永不过期）：** `¥19.9` / `$3.39`（500 点）
 
-### 🔒 隐私、安全与合规说明
+### 🔒 隐私与定位说明
 
-- **正式签名包：** 本仓库发布的均为关闭调试开关（`debuggable=false`）、经过 R8 精简的正式签名版本，支持无缝覆盖升级。
-- **克制权限清单：** 已剔除多余的权限声明（如未使用的通知、高采样率传感器及音频设置修改权限）。
-- **中立工具定位：** Mango 仅作为通用漫画图片翻译与本地阅读工具，不托管漫画内容、不内置任何资源源，也不提供绕过 DRM 或付费墙的功能。
+- **官方正式版：** 本仓库发布的均为官方正式签名安装包，支持安全覆盖升级。
+- **权限克制：** 仅申请阅读与更新所需的基础权限，不多要无关权限。
+- **中立工具定位：** Mango 仅作为通用漫画图片翻译与本地阅读工具，不托管漫画内容、不内置任何资源源，也不提供绕过付费墙或 DRM 的功能。
 
 ### ❓ 常见问题
 
 <details>
-<summary><strong>为什么安装包大约有 92 MB？</strong></summary>
+<summary><strong>切到后台回消息，回来会重新翻译再扣一次费吗？</strong></summary>
 
-Mango 内置了完整的 **GeckoView 153** 浏览器渲染引擎与 Rust/WASM 广告拦截内核，从而实现原图级捕获、精准原位替换与原生去广告，而不依赖粗糙的截屏悬浮窗。正式版已通过 R8 代码精简及原生库/DEX 压缩大幅瘦身，将安装包控制在约 92 MB。
-</details>
-
-<details>
-<summary><strong>切到后台被手机杀了，回来会重新翻译再扣一次费吗？</strong></summary>
-
-不会。Mango 内置了 **12 小时防杀后台已译页磁盘缓存**，12 小时内重回阅读页直接从本地恢复已译画面，不会重复请求服务端或二次扣点。
+不会。Mango 会将已翻译的页面在本地保留 12 小时，切回阅读页直接秒开，不会重复扣点。
 </details>
 
 <details>
 <summary><strong>电脑插件买的卡或永久点数，安卓端能直接用吗？</strong></summary>
 
 可以。登录同一个 Mango 账号即可在 Chrome、Firefox 与 Android 端无缝共享卡密与点数余额。
+</details>
+
+<details>
+<summary><strong>遇到空白图或翻译失败会扣点吗？</strong></summary>
+
+不会。失败图与无文字空白图均不扣费。
 </details>
 
 ### 💬 社区与联系我们
