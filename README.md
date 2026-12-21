@@ -51,7 +51,7 @@ This is the official download repository for **Mango for Android** (`https://man
 **Installation Steps:**
 1. Download the latest `.apk` from **[GitHub Releases](https://github.com/Mistsink/mango-android-releases/releases/latest)** or **[mangaot.top/en/android](https://mangaot.top/en/android)**.
 2. Tap the downloaded file to install. If Android asks, allow *"Install unknown apps"* for your browser or file manager.
-3. Open **Mango**, sign in to claim your **10 free trial credits** (synced with desktop extensions), and start reading.
+3. Open **Mango**, sign in to claim your **30 free trial credits** (synced with desktop extensions), and start reading.
 4. Future updates can be installed directly inside the app.
 
 ### 🌐 Multi-Platform Ecosystem & Synced Pricing
@@ -66,7 +66,7 @@ Your account, passes, and credit balance sync automatically across all platforms
 | **iOS (Native App)** | In Development | Release updates shared on [Discord](https://discord.gg/QyaNGXZ9Sr) |
 
 **Pricing (Synced Across Chrome, Firefox & Android):**
-- **Free Trial:** 10 starter credits included on signup. Credits are charged only per successfully translated image—**failed or blank images are never billed**.
+- **Free Trial:** 30 starter credits included on signup. Credits are charged only per successfully translated image—**failed or blank images are never billed**.
 - **Weekly Pass:** `$1.69` / `¥9.9` (7 days, 300 credits)
 - **Monthly Pass (Popular):** `$4.99` / `¥29.9` (30 days, 1,500 credits)
 - **Pro Monthly Pass:** `$7.99` / `¥49.9` (30 days, 3,000 credits)
@@ -102,7 +102,7 @@ Failed or blank images are never billed.
 
 - **Discord:** [discord.gg/QyaNGXZ9Sr](https://discord.gg/QyaNGXZ9Sr)
 - **QQ Group:** [Join QQ Group](https://qm.qq.com/q/HgkDI91wIg)
-- **Email:** `fireworkhy@gmail.com`
+- **Email:** `support@mail.mangaot.top`
 
 ---
 
@@ -139,7 +139,7 @@ Failed or blank images are never billed.
 **安装步骤：**
 1. 前往 **[GitHub Releases](https://github.com/Mistsink/mango-android-releases/releases/latest)** 或官网 **[mangaot.top/zh-CN/android](https://mangaot.top/zh-CN/android)** 下载最新 `.apk` 安装包。
 2. 点击安装包完成安装；若安卓系统提示权限，允许当前浏览器或文件管理器安装未知来源应用即可。
-3. 打开 **Mango** 登录账号领取 **10 积分免费试用**（与电脑端扩展额度互通），即可开始阅读。
+3. 打开 **Mango** 登录账号领取 **30 积分免费试用**（与电脑端扩展额度互通），即可开始阅读。
 4. 后续有新版本时，可直接在应用内升级。
 
 ### 🌐 全端支持与同步定价
@@ -154,7 +154,7 @@ Failed or blank images are never billed.
 | **iOS 原生客户端** | 开发中 | 上线动态将在 [QQ 群](https://qm.qq.com/q/HgkDI91wIg) 与 [Discord](https://discord.gg/QyaNGXZ9Sr) 第一时间通知 |
 
 **透明定价（Chrome / Firefox / Android 全端通用）：**
-- **注册试用：** 新注册即赠 10 积分免费试用；按实际翻译成功图片扣点，**失败图或空白图不扣费**。
+- **注册试用：** 新注册即赠 30 积分免费试用；按实际翻译成功图片扣点，**失败图或空白图不扣费**。
 - **周卡：** `¥9.9` / `$1.69`（7 天有效，300 点）
 - **月卡（最受欢迎）：** `¥29.9` / `$4.99`（30 天有效，1,500 点）
 - **Pro 月卡：** `¥49.9` / `$7.99`（30 天有效，3,000 点）
@@ -190,4 +190,4 @@ Failed or blank images are never billed.
 
 - **QQ 交流群：** [点击加入 QQ 群](https://qm.qq.com/q/HgkDI91wIg)
 - **Discord：** [discord.gg/QyaNGXZ9Sr](https://discord.gg/QyaNGXZ9Sr)
-- **联系邮箱：** `fireworkhy@gmail.com`
+- **联系邮箱：** `support@mail.mangaot.top`
