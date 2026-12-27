@@ -2,7 +2,7 @@
 
 # 🥭 Mango for Android — Official Release Distribution
 
-**Fast, affordable, multi-platform AI manga & webtoon translator with a built-in manga browser.**
+**Fast (~1s/page), affordable (from $1.69 / $0.0027 per page), 15-language AI manga & webtoon translator with a built-in manga browser.**
 
 [![Latest Release](https://img.shields.io/github/v/release/Mistsink/mango-android-releases?color=F58B1D&label=Latest%20APK&style=flat-square)](https://github.com/Mistsink/mango-android-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/Android-12%2B-7FA95E?style=flat-square&logo=android&logoColor=white)](https://mangaot.top/en/android)
@@ -10,7 +10,7 @@
 [![Firefox Add-on](https://img.shields.io/badge/Firefox-Add--on-FF7139?style=flat-square&logo=firefox&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/mangaot/)
 [![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/QyaNGXZ9Sr)
 
-[Official Website](https://mangaot.top) · [Android Download Page](https://mangaot.top/en/android) · [Download Latest APK](https://github.com/Mistsink/mango-android-releases/releases/latest) · [Guides](https://mangaot.top/en/guides)
+[Official Website](https://mangaot.top) · [Android Download Page](https://mangaot.top/en/android) · [Download Latest APK](https://github.com/Mistsink/mango-android-releases/releases/latest) · [2026 Price Comparison](https://mangaot.top/en/guides/cheapest-ai-manga-translator) · [Ichigo Alternatives](https://mangaot.top/en/compare/best-ichigo-alternatives)
 
 **Language:** [English](#english) | [简体中文](#简体中文)
 
@@ -22,7 +22,7 @@
 
 ## English
 
-This is the official download repository for **Mango for Android** (`https://mangaot.top`), hosting official release APKs and in-app updates.
+This is the official download repository for **Mango for Android** (`https://mangaot.top`), hosting official signed release APKs and in-app updates.
 
 **Mango** (**Mango — AI Manga Translator** / **Mango 漫画翻译**) is a neutral, general-purpose AI manga and webtoon translator for everyday readers and language learners—built around four simple promises: **Affordable · Multi-Platform · Fast · Effortless**.
 
@@ -30,7 +30,7 @@ This is the official download repository for **Mango for Android** (`https://man
 
 - **Built-in Manga Browser:** Read web comics cleanly right inside Mango—no buggy third-party browser extensions or floating screenshot overlays.
 - **Smooth Auto-Translation as You Scroll:** Translates the panels on your screen automatically as you read, keeping the pace natural and uninterrupted.
-- **Fast & Art-Respecting Translation:**
+- **Fast & Art-Respecting Translation (~1s/page):**
   - Translates standard manga pages in **about a second**, and handles long vertical Korean webtoons smoothly too.
   - Preserves original speech bubbles, vertical Japanese reading feel, font styles, colors, and surrounding artwork.
   - Carefully **protects hand-drawn sound effects (SFX) and stylized art text** instead of smudging the art.
@@ -38,8 +38,20 @@ This is the official download repository for **Mango for Android** (`https://man
 - **Per-Site Memory:** Remembers your preferred target language and auto-translate toggle for each site automatically.
 - **No Double-Charging When Switching Apps:** Already-translated pages stay saved locally for 12 hours—even if you switch to reply to a message and come back, your chapter reopens right away without charging credits again.
 - **Local CBZ / ZIP / PDF Reader:** Open and translate your own local comic files directly inside Mango.
-- **9 Target Languages:** Translates from Japanese, Korean, English, and more into **Simplified Chinese, Traditional Chinese, English, Japanese, Korean, Spanish, French, Portuguese, and Italian**.
+- **15 Target Languages:** Translates from Japanese, Korean, English, and more into **English, Simplified Chinese, Traditional Chinese, Japanese, Korean, Spanish, French, Portuguese, Italian, German, Indonesian, Vietnamese, Russian, Thai, and Arabic**.
 - **In-App Auto-Updater:** Notifies you inside the app whenever a new version is ready so you can update in a tap.
+
+### 💰 2026 AI Manga Translator Per-Page Cost & Speed Comparison
+
+| Tool | Typical Entry / Plan Cost | Cost Per Page (Est.) | Free Trial | Speed & Key Strengths | Native Android App |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| **Mango** | **$1.69** (300 cr, 7d) · **$3.39** (500 lifetime) · **$4.99** (1,500 cr, 30d) · **$7.99** (3,000 cr, 30d) | **`$0.0027–$0.0068/page`** (`¥0.0166–¥0.040/页`) | **30 pages** (no card, failed/blank free) | **~1s/page**, 15 target languages, zero API key setup, SFX protection | **Yes (APK)** |
+| **Ichigo Reader** | Subscription / tiered monthly plans | Higher per-chapter on casual usage | Limited trial | Strong multi-LLM switching & reader polish | Browser / Web |
+| **Torii Image Translator** | Credit packs / subscription | Mid–high depending on model chosen | Limited trial | Excellent PSD/manual editor & BYOK flexibility | Browser extension |
+| **Sumi / Extension Tools** | Monthly or usage-based | Varies by tier | Limited | Clean UI for desktop browser reading | Primarily desktop |
+| **Immersive Translate + API** | Extension + your own LLM API bill | API-dependent (+ setup time) | Free base tier | Broad web translation beyond comics; requires API key config | Browser extension |
+
+*Competitor plans and limits change frequently—always confirm current pricing on each vendor's official site. Full breakdown: [2026 Cheapest AI Manga Translators](https://mangaot.top/en/guides/cheapest-ai-manga-translator) · [Best Ichigo Alternatives](https://mangaot.top/en/compare/best-ichigo-alternatives).*
 
 ### 📥 Download & Install
 
@@ -51,7 +63,7 @@ This is the official download repository for **Mango for Android** (`https://man
 **Installation Steps:**
 1. Download the latest `.apk` from **[GitHub Releases](https://github.com/Mistsink/mango-android-releases/releases/latest)** or **[mangaot.top/en/android](https://mangaot.top/en/android)**.
 2. Tap the downloaded file to install. If Android asks, allow *"Install unknown apps"* for your browser or file manager.
-3. Open **Mango**, sign in to claim your **30 free trial credits** (synced with desktop extensions), and start reading.
+3. Open **Mango**, sign in to claim your **30 free trial credits** (no card required, synced with desktop extensions), and start reading.
 4. Future updates can be installed directly inside the app.
 
 ### 🌐 Multi-Platform Ecosystem & Synced Pricing
@@ -66,11 +78,11 @@ Your account, passes, and credit balance sync automatically across all platforms
 | **iOS (Native App)** | In Development | Release updates shared on [Discord](https://discord.gg/QyaNGXZ9Sr) |
 
 **Pricing (Synced Across Chrome, Firefox & Android):**
-- **Free Trial:** 30 starter credits included on signup. Credits are charged only per successfully translated image—**failed or blank images are never billed**.
-- **Weekly Pass:** `$1.69` / `¥9.9` (7 days, 300 credits)
-- **Monthly Pass (Popular):** `$4.99` / `¥29.9` (30 days, 1,500 credits)
-- **Pro Monthly Pass:** `$7.99` / `¥49.9` (30 days, 3,000 credits)
-- **Lifetime Credits (Never Expire):** `$3.39` / `¥19.9` (500 credits)
+- **Free Trial:** 30 starter credits included on signup — no card required. Credits are charged only per successfully translated image—**failed or blank images are never billed**.
+- **Weekly Pass:** `$1.69` / `¥9.9` (7 days, 300 credits → `$0.0056/page` / `¥0.033/页`)
+- **Lifetime Credits (Never Expire):** `$3.39` / `¥19.9` (500 credits → `$0.0068/page` / `¥0.040/页`)
+- **Monthly Pass (Popular):** `$4.99` / `¥29.9` (30 days, 1,500 credits → `$0.0033/page` / `¥0.020/页`)
+- **Pro Monthly Pass:** `$7.99` / `¥49.9` (30 days, 3,000 credits → `$0.0027/page` / `¥0.0166/页`)
 
 ### 🔒 Privacy & Positioning
 
@@ -118,7 +130,7 @@ Failed or blank images are never billed.
 
 - **内置专属漫画浏览器：** 打开即看，告别容易闪退的魔改浏览器与错位的截屏悬浮球，阅读体验干净顺手。
 - **边滑边译，顺畅不断档：** 开启自动翻译后随滑动自动翻译当前画面，阅读节奏自然流畅。
-- **速度快、不毁原画：**
+- **速度快、不毁原画（约 1 秒/页）：**
   - 常规漫画单页约 **1 秒** 即可完成翻译，超长韩漫条漫也能流畅连译。
   - 保留原对话气泡、日漫竖排观感、字体配色与原画细节。
   - **主动保护手绘拟声词与艺术字**，不把原画糊成一团。
@@ -126,8 +138,20 @@ Failed or blank images are never billed.
 - **分站点记住偏好：** 自动记住每个常用网站的目标语言和自动翻译开关，下次打开直接看。
 - **切出去回消息不重复扣费：** 已翻译的页面会在本地保留 12 小时，中途切去回微信再回来直接秒开，**绝不二次扣点**。
 - **支持本地 CBZ / ZIP / PDF 阅读：** 手机里保存的本地漫画文件也能直接翻看或按需翻译。
-- **支持 9 种目标语言：** 支持将日语、韩语、英语等漫画翻译为 **简体中文、繁体中文、英语、日语、韩语、西班牙语、法语、葡萄牙语、意大利语**。
+- **支持 15 种目标语言：** 支持将日语、韩语、英语等漫画翻译为 **简体中文、繁体中文、英语、日语、韩语、西班牙语、法语、葡萄牙语、意大利语、德语、印尼语、越南语、俄语、泰语、阿拉伯语**。
 - **应用内一键更新：** 有新版时会在应用内提醒，无需手动折腾即可原地升级。
+
+### 💰 2026 AI 漫画翻译单页成本与速度横评
+
+| 工具 | 常见方案与定价 | 折合单页成本 | 免费试用 | 速度与特色 | 原生 Android App |
+| :--- | :--- | :--- | :--- | :--- | :---: |
+| **Mango** | **¥9.9**（300 点/7天）· **¥19.9**（500 永久点）· **¥29.9**（1,500 点/30天）· **¥49.9**（3,000 点/30天） | **`¥0.0166–¥0.040/页`**（`$0.0027–$0.0068/page`） | **30 页**（免绑卡，失败/空白图不扣点） | **约 1 秒/页**，15 语目标语言，免配 API Key，保护拟声词 | **有（APK）** |
+| **Ichigo Reader** | 分档月度订阅为主 | 轻度/单话追更成本相对偏高 | 有限试用 | 支持多大模型切换，阅读体验成熟 | 网页 / 扩展为主 |
+| **Torii Image Translator** | 点数包 / 订阅 | 视所选模型而定（中高） | 有限试用 | 强项是 PSD/手动精修编辑与 BYOK 自备 Key | 浏览器扩展 |
+| **Sumi 等扩展工具** | 月付或按量 | 视套餐而定 | 有限试用 | 桌面浏览器阅读界面简洁 | 桌面端为主 |
+| **沉浸式翻译 + 自备 API** | 扩展 + 自付模型 API 账单 | 视模型而定（需自行配置） | 基础功能免费 | 泛网页翻译强；需自行申请与维护 API Key | 浏览器扩展 |
+
+*竞品定价与额度可能随时间调整，请以各官网最新公示为准。完整对比：[2026 最省钱 AI 漫画翻译横评](https://mangaot.top/zh-CN/guides/cheapest-ai-manga-translator) · [Ichigo 替代方案对比](https://mangaot.top/zh-CN/compare/best-ichigo-alternatives)。*
 
 ### 📥 下载与安装
 
@@ -139,7 +163,7 @@ Failed or blank images are never billed.
 **安装步骤：**
 1. 前往 **[GitHub Releases](https://github.com/Mistsink/mango-android-releases/releases/latest)** 或官网 **[mangaot.top/zh-CN/android](https://mangaot.top/zh-CN/android)** 下载最新 `.apk` 安装包。
 2. 点击安装包完成安装；若安卓系统提示权限，允许当前浏览器或文件管理器安装未知来源应用即可。
-3. 打开 **Mango** 登录账号领取 **30 积分免费试用**（与电脑端扩展额度互通），即可开始阅读。
+3. 打开 **Mango** 登录账号领取 **30 积分免费试用**（免绑卡，与电脑端扩展额度互通），即可开始阅读。
 4. 后续有新版本时，可直接在应用内升级。
 
 ### 🌐 全端支持与同步定价
@@ -154,11 +178,11 @@ Failed or blank images are never billed.
 | **iOS 原生客户端** | 开发中 | 上线动态将在 [QQ 群](https://qm.qq.com/q/HgkDI91wIg) 与 [Discord](https://discord.gg/QyaNGXZ9Sr) 第一时间通知 |
 
 **透明定价（Chrome / Firefox / Android 全端通用）：**
-- **注册试用：** 新注册即赠 30 积分免费试用；按实际翻译成功图片扣点，**失败图或空白图不扣费**。
-- **周卡：** `¥9.9` / `$1.69`（7 天有效，300 点）
-- **月卡（最受欢迎）：** `¥29.9` / `$4.99`（30 天有效，1,500 点）
-- **Pro 月卡：** `¥49.9` / `$7.99`（30 天有效，3,000 点）
-- **永久点数包（永不过期）：** `¥19.9` / `$3.39`（500 点）
+- **注册试用：** 新注册即赠 30 积分免费试用（免绑卡）；按实际翻译成功图片扣点，**失败图或空白图不扣费**。
+- **周卡：** `¥9.9` / `$1.69`（7 天有效，300 点 → `¥0.033/页` / `$0.0056/page`）
+- **永久点数包（永不过期）：** `¥19.9` / `$3.39`（500 点 → `¥0.040/页` / `$0.0068/page`）
+- **月卡（最受欢迎）：** `¥29.9` / `$4.99`（30 天有效，1,500 点 → `¥0.020/页` / `$0.0033/page`）
+- **Pro 月卡：** `¥49.9` / `$7.99`（30 天有效，3,000 点 → `¥0.0166/页` / `$0.0027/page`）
 
 ### 🔒 隐私与定位说明
 
